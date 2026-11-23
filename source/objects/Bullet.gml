@@ -58,6 +58,7 @@ lib_id=1
 action_id=603
 applies_to=self
 */
+if(other.object_index != BulletBlock and difficulty != 0) exit;
 other.image_alpha = 1
 other.alarm[0] = 50
 sound_play_auto("flashlight1")

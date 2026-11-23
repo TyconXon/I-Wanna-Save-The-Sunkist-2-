@@ -6,7 +6,9 @@ potential=instance_place(x,y-1,MovingSolid)
 if(potential!=noone) with(potential) {other.vspeed=min(0,vspeed)}
 else vspeed=0
 
-
+if(instance_place(x,y-1,StickyBlock)){
+    if key_jump() {vspeed = -1;hspeed=0}
+}
 
 with(instance_place(x,y,IceField)) {
 

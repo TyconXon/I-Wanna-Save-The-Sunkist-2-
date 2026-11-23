@@ -202,7 +202,7 @@ if (scaling) {
 if (rotating) {
     image_angle+=rotate*dt
 }
-if(variable_local_exists("notVisibleTillThen")) visible=true
+if(variable_local_exists("notVisibleTillThen")) if(notVisibleTillThen) visible=true
 if(variable_local_exists("extending")) {
 
     if(variable_local_exists("extendingMiddle")){

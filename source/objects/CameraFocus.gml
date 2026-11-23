@@ -60,3 +60,8 @@ if (activate_on_create || instance_place(x,y,Player)) {
     alarm[0]=2
     following=1
 }
+#define Draw_0
+/*"/*'/**//* YYD ACTION
+lib_id=1
+action_id=425
+*/
