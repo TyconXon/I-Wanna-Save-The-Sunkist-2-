@@ -41,9 +41,15 @@ if(distance_to_object(Player) < growdistance and !birthed){
   thenew.growdistance = growdistance
   thenew.growspeed = growspeed
   thenew.sizedecrement = sizedecrement
+  thenew.bigid = id
 
 }else if(distance_to_object(AshGrowthChild) > growdistance){
   birthed=false
+}else {
+    birthed = false
+    with(AshGrowthChild){
+        if (bigid == other.id) other.birthed = true
+    }
 }
 #define Collision_Player
 /*"/*'/**//* YYD ACTION

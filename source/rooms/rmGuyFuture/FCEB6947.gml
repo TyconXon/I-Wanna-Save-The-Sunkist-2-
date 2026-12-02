@@ -1,6 +1,6 @@
 //gm82 fields begin
 type="extended"
-tileset=bgExtendedGuyRock16
+tileset=bgUntexturedInv
 grid=16
-depth=1040
+depth=1200
 //gm82 fields end

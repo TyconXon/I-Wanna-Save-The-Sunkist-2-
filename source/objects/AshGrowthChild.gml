@@ -17,6 +17,7 @@ birthed = false
 chosenx=0
 choseny=0
 thenew=noone
+bigid=0
 
 image_xscale = 0
 image_yscale = 0
@@ -48,6 +49,7 @@ if(distance_to_object(Player) < growdistance){
                   thenew.growdistance = growdistance - sizedecrement
                   thenew.growspeed = growspeed
                   thenew.sizedecrement = sizedecrement
+                  thenew.bigid = bigid
   }
 }else if(!instance_exists(thenew)){
   //shrink

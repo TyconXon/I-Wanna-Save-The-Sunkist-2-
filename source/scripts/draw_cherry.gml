@@ -53,6 +53,8 @@ draw_line_width_color(-2.25,-2,+1.5,-2,1.5,black,black)
 draw_circle_color(-1.5,-1,1.5,black,black,0)
 draw_circle_color(+0.5,-1,1,black,black,0)
 
+
+
 draw_set_alpha(1.0)
 
 d3d_transform_stack_pop()
