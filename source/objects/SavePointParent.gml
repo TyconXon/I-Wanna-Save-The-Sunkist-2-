@@ -100,6 +100,15 @@ applies_to=self
 */
 if (!global.contact_saves && !global.press_shoot_saves && !other.dead and not standingsave) event_user(0)
 instance_destroy_other()
+#define Mouse_7
+/*"/*'/**//* YYD ACTION
+lib_id=1
+action_id=603
+applies_to=self
+*/
+var cursored; cursored=instance_position(mouse_room_x(),mouse_y,self.id)
+if(!cursored or time_display == "") exit;
+move_player(x,y,0)
 #define Other_7
 /*"/*'/**//* YYD ACTION
 lib_id=1
@@ -141,7 +150,9 @@ applies_to=self
 */
 var textdraw; textdraw=""
 
-if (idolmaster) {
+var cursored; cursored=instance_position(mouse_room_x(),mouse_y,self.id)
+
+if (idolmaster or cursored) {
     textdraw+=time_display
     idolmaster-=1
 }
@@ -149,6 +160,10 @@ if (idolmaster) {
 if (notice) {
     textdraw+="#"+msg
     notice=0
+}
+
+if(cursored){
+    textdraw+=" [Click]"
 }
 
 if (textdraw!="") draw_sign_text(mean(bbox_left,bbox_right),bbox_top-10,font,color,textdraw,false)
