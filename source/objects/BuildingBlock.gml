@@ -93,4 +93,16 @@ lib_id=1
 action_id=603
 applies_to=self
 */
+var a,b;
+
+/*
+if (alarm[0] mod 4 < 2) {
+    a=xstart-1
+    b=ystart-1
+} else {
+    a=xstart+1
+    b=ystart+1
+}
+*/
+
 draw_sprite_9slice(sprite_index,image_index,x,y,sprite_width,sprite_height,1,1,image_angle,image_blend,image_alpha,32,32,0,0,1)

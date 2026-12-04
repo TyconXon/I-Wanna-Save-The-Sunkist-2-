@@ -2,7 +2,9 @@
 sprite_index=sprASingleRain
 sound="wade6"
 movement=true
-vsp=6.25
+vsp=10
+control=true
+execute_code="x+=5"
 sunkist=true
 followCoordinate="onceX"
 sprite_index=sprASingleRain
