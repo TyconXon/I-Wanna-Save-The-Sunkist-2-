@@ -28,6 +28,9 @@
 	|bgMarkMazes32
 	|bgMarkMazes16
 	|bgBrownBlock32
+	|bgFencing
+	|bgThickFence
+	|bgWhiteFence
 	|bgDeepFriedBlocks
 	|bgSharpBlocks
 	|bgWireBricks

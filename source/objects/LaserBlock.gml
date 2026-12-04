@@ -104,6 +104,8 @@ lib_id=1
 action_id=603
 applies_to=self
 */
-draw_line_width_color(middlex,middley,reachx,reachy,curwidth,color_blend(c_yellow,c_orange),c_orange)
-
+if(image_blend == c_white)
+    draw_line_width_color(middlex,middley,reachx,reachy,curwidth,color_blend(c_yellow,c_orange),c_orange)
+else
+    draw_line_width_color(middlex,middley,reachx,reachy,curwidth,color_blend(c_white,image_blend),image_blend)
 draw_self()

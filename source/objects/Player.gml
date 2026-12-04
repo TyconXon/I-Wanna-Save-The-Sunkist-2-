@@ -401,7 +401,7 @@ if (!frozen) {
             if (vflip==-1) vspeed=max(-maxVspeed,vspeed)
             else if (vflip==1) vspeed=min(vspeed,maxVspeed)
     }else{
-          make_afterimage() if(vspeed>maxVspeed*2) {onfire=true;}
+          if(vspeed>1) make_afterimage() if(vspeed>maxVspeed*2) {onfire=true;}
     }
     
     //update ground and platform detection

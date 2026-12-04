@@ -35,6 +35,10 @@ lib_id=1
 action_id=603
 applies_to=self
 */
+if(instance_exists(bigid)){
+ x = bigid.x - (bigid.xstart - xstart)
+ y = bigid.y - (bigid.ystart - ystart)
+}
 
 if(distance_to_object(Player) < growdistance){
   //grow

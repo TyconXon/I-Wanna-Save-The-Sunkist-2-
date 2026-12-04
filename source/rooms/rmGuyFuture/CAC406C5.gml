@@ -1,3 +1,3 @@
 //gm82 fields begin
-shaketime=150
+shaketime=10
 //gm82 fields end
