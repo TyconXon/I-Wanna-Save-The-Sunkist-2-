@@ -1,3 +1,3 @@
 //gm82 fields begin
-BGM="Seasons"
+BGM="Labyrinth"
 //gm82 fields end

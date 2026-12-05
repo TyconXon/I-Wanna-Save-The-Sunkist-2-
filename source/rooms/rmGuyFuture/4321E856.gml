@@ -1,3 +1,3 @@
 //gm82 fields begin
-warpCoord[0]=48 warpCoord[1]=544
+inst=rmGuyFuture_0D3ECC32
 //gm82 fields end

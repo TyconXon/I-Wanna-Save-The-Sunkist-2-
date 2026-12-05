@@ -1,3 +1,4 @@
 //gm82 fields begin
-warpCoord[0]=48 warpCoord[1]=544
+movement=true
+grav=0.2
 //gm82 fields end
