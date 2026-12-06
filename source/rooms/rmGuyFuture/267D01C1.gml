@@ -1,4 +1,3 @@
 //gm82 fields begin
-physics=true
-baseGravDefault=0.2
+inst=rmGuyFuture_4D118C77
 //gm82 fields end

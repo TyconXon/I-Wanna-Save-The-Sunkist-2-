@@ -1,5 +1,5 @@
 //gm82 fields begin
-msg="Changed path"
+msg="Delicious Path"
 sprite_index=sprTestChamberPanel
 image_speed=0
 image_index=3
